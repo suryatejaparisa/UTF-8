@@ -1,12 +1,12 @@
 # UTF-8
 # Reasearch on Unicode Transformation Format – 8 Bit
-## How UTF-8 Splits Up Each Byte:
+## How Computer Recognizes UTF-8 Stream Bytes:
 
-Each byte must wear a specific "label" at the front. So a computer reading the stream never gets lost. The Unicode code point ranges from U+0000 to U+10FFFF and there exists 1,112,064 possible code points in total.
+Each byte must wear a specific "label" at the front. So when a computer is reading the stream it never gets lost. The Unicode code point ranges from U+0000 to U+10FFFF and there exists 1,112,064 valid code points in total.
 
 ## The Leading-Bit Rule:
 
-When a UTF-8 decoder reads a starting byte, it looks at the very beginning of the 8-bit pattern as follows:
+When a UTF-8 decoder reads a starting byte, it looks at the very beginning of the 8-bits and decodes the pattern as follows:
 
 |**First Byte Pattern**|**Number of Leading 1s**|**Total Bytes in Character**|
 |:---------------------|:-----------------------|:---------------------------|
@@ -41,7 +41,7 @@ Convert the hex value to binary and count how many bits it takes from its leftmo
 * 17 to 21 bits → 4 bytes
 
 > [!NOTE]
-> There are 1,112,064 possible valid code points in total as mentioned in the start. But the highest value possible is 1,114,111. So the values range is 0 - 1,114,111 and remember "1,114,111" is 1,114,112th value. So even if 1,114,112 values are possible in total but why there are only 1,112,064 valid code points in total. Its beacause Unicode permanently bans a block of 2,048 numbers in the middle (U+D800 to U+DFFF) from being used as valid UTF-8 characters. i.e ( 1,114,112 (max possible values) - 1,112,064 (valid code points) = 2048. These 2048 values are surrogate positions strictly used for UTF-16 internal pairing.
+> There are 1,112,064 valid code points in total as mentioned in the start. But the highest value possible is 1,114,111. So the values range is 0 - 1,114,111 and remember "1,114,111" is 1,114,112th value. So even if 1,114,112 values are possible in total but why there are only 1,112,064 valid code points in total. Its beacause Unicode permanently bans a block of 2,048 numbers in the middle (U+D800 to U+DFFF) from being used as valid UTF-8 characters. i.e ( 1,114,112 (max possible values) - 1,112,064 (valid code points) = 2048. These 2048 values are surrogate positions strictly used for UTF-16 internal pairing.
 
 # Lets take an example '₹' character and see how it was encoded in UTF-8 format and stored in computers.
 
