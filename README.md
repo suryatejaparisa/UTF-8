@@ -60,6 +60,7 @@ Lets solve it:\
 So as per the Method 1:\
 U+20B9 falls in 3rd category which is:
 |U+0800 to U+FFFF|16 bits|3 bytes|1110xxxx 10xxxxxx 10xxxxxx|
+|----------------|-------|-------|--------------------------|
 And by using Method 2:
 The 0010 0000 1011 1001 binary sequence has 14 bits(counting from leftmost 1) and falls in category 3.
 * i.e • 12 to 16 bits → 3 bytes.
