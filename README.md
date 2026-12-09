@@ -6,9 +6,9 @@ Every byte in UTF-8 has 8 bits total, and each byte must wear a specific "label"
 
 ## The Leading-Bit Rule:
 
-When a UTF-8 decoder reads a starting byte, it looks at the very beginning of the 8-bit pattern:
+When a UTF-8 decoder reads a starting byte, it looks at the very beginning of the 8-bit pattern as follows:
 
-First Byte Pattern	Number of Leading 1s	Total Bytes in Character
+**First Byte Pattern**	**Number of Leading 1s**	**Total Bytes in Character**
 0xxxxxxx			0 ones					1 byte (Standard ASCII)
 110xxxxx			2 ones					2 bytes (1 start + 1 continuation)
 1110xxxx			3 ones					3 bytes (1 start + 2 continuations)
