@@ -71,3 +71,8 @@ Now filling the raw bits (10 0000 1011 1001) from LSB in 3 bytes format (1110xxx
 * Byte 3: 10 + 11 1001 = 10111001 (Hex: 0xB9)
 
 # So '₹' == E2 82 B9 (UTF-8)
+
+
+
+
+Created by [P Surya Teja](https://github.com)
