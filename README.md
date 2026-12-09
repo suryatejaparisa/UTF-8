@@ -40,7 +40,7 @@ Convert the hex value to binary and count how many bits it takes from its leftmo
 * 12 to 16 bits → 3 bytes
 * 17 to 21 bits → 4 bytes
 
-> [! ## ***(Fun Info)***] 
+> [!Fun Info] 
 > There are 1,112,064 possible valid code points in total as mentioned in the start. But the highest value possible is 1,114,111. So the values range is 0 - 1,114,111 and remember "1,114,111" is 1,114,112th value. So even if 1,114,112 values are possible in total but why there are only 1,112,064 valid code points in total. Its beacause Unicode permanently bans a block of 2,048 numbers in the middle (U+D800 to U+DFFF) from being used as valid UTF-8 characters. i.e ( 1,114,112 (max possible values) - 1,112,064 (valid code points) = 2048. These 2048 values are surrogate positions strictly used for UTF-16 internal pairing.
 
 # Lets take an example '₹' character and see how it was encoded in UTF-8 format and stored in computers.
@@ -58,7 +58,7 @@ Lets solve it using two methods shown as above:
 So as per Method 1, U+20B9 falls in 3rd category which is:\
 U+0800 to U+FFFF; 16 bits; 3 bytes; 1110xxxx 10xxxxxx 10xxxxxx\
 And using Method 2, 0010 0000 1011 1001 binary sequence has 14 bits(counting from leftmost 1) and falls in category 3.\
-i.e • 12 to 16 bits → 3 bytes\
+i.e • 12 to 16 bits → 3 bytes.
 
 Now filling the raw bits(10 0000 1011 1001) from LSB in 3 bytes format(1110xxxx 10xxxxxx 10xxxxxx):
 * Byte 1: 1110 + 00 10 = 11100010 (Hex: 0xE2)
