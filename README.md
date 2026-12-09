@@ -75,4 +75,7 @@ Now filling the raw bits (10 0000 1011 1001) from LSB in 3 bytes format (1110xxx
 
 
 
-Created by [P Surya Teja](https://github.com)
+
+<p align="right">
+  Author <a href="https://github.com">Parisa Surya Teja</a>
+</p>
