@@ -1,5 +1,5 @@
 # UTF-8
-#Reasearch on Unicode Transformation Format – 8 Bit
+# Reasearch on Unicode Transformation Format – 8 Bit
 
 Unicode code point range: U+0000 to U+10FFFF (1,112,064 possible code points total).
 
