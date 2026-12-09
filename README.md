@@ -1,13 +1,10 @@
 # UTF-8
 # Reasearch on Unicode Transformation Format – 8 Bit
+## How UTF-8 Splits Up Each Byte:
 
-Unicode code point range: U+0000 to U+10FFFF (1,112,064 possible code points total).
+Every byte in UTF-8 has 8 bits total, and each byte must wear a specific "label" at the front so a computer reading the stream never gets lost and Unicode code point range is U+0000 to U+10FFFF (1,112,064 possible code points total).
 
-# How UTF-8 Splits Up Each Byte:
-
-Every byte in UTF-8 has 8 bits total, and each byte must wear a specific "label" at the front so a computer reading the stream never gets lost:
-
-# The Leading-Bit Rule:
+## The Leading-Bit Rule:
 
 When a UTF-8 decoder reads a starting byte, it looks at the very beginning of the 8-bit pattern:
 
