@@ -65,7 +65,7 @@ And as per Method 2:\
 The 0010 0000 1011 1001 binary sequence has 14 bits(counting from leftmost 1) and falls in category 3.
 * i.e 12 to 16 bits → 3 bytes.
 
-Now filling the raw bits(10 0000 1011 1001) from LSB in 3 bytes format(1110xxxx 10xxxxxx 10xxxxxx):
+Now filling the raw bits (10 0000 1011 1001) from LSB in 3 bytes format (1110xxxx 10xxxxxx 10xxxxxx):
 * Byte 1: 1110 + 00 10 = 11100010 (Hex: 0xE2)
 * Byte 2: 10 + 0000 10 = 10000010 (Hex: 0x82)
 * Byte 3: 10 + 11 1001 = 10111001 (Hex: 0xB9)
