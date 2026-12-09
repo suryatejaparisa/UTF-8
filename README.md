@@ -15,7 +15,8 @@ When a UTF-8 decoder reads a starting byte, it looks at the very beginning of th
 |1110xxxx|3 ones|3 bytes (1 start + 2 continuations)|
 |11110xxx|4 ones|4 bytes (1 start + 3 continuations)|
 
-(Note that a byte starting with 10xxxxxx has only one leading 1, which tells the reader "I am a continuation byte, not a starting byte.")
+> [!IMPORTANT] 
+> A byte starting with 10xxxxxx has only one leading 1, which tells the reader "I am a continuation byte, not a starting byte".
 
 # Methods to check a specific Unicode code point uses which byte pattern.
 
