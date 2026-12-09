@@ -40,14 +40,14 @@ Convert the hex value to binary and count how many bits it takes from its leftmo
 * 12 to 16 bits → 3 bytes
 * 17 to 21 bits → 4 bytes
 
-> [!Fun Info] 
+> [!Fun] 
 > There are 1,112,064 possible valid code points in total as mentioned in the start. But the highest value possible is 1,114,111. So the values range is 0 - 1,114,111 and remember "1,114,111" is 1,114,112th value. So even if 1,114,112 values are possible in total but why there are only 1,112,064 valid code points in total. Its beacause Unicode permanently bans a block of 2,048 numbers in the middle (U+D800 to U+DFFF) from being used as valid UTF-8 characters. i.e ( 1,114,112 (max possible values) - 1,112,064 (valid code points) = 2048. These 2048 values are surrogate positions strictly used for UTF-16 internal pairing.
 
 # Lets take an example '₹' character and see how it was encoded in UTF-8 format and stored in computers.
 
 The decimal Unicode value of the Indian Rupee sign (₹) is 8377.\
 Now convert decimal to hexadecimal value which is U+20B9.\
-Now convert hexadecimal value to raw binary sequence which is \
+Now convert hexadecimal value to raw binary sequence which is as follows:
 * 2 = 0010
 * 0 = 0000
 * B (11) = 1011
