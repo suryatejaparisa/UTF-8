@@ -3,11 +3,11 @@
 
 Unicode code point range: U+0000 to U+10FFFF (1,112,064 possible code points total).
 
-#How UTF-8 Splits Up Each Byte:
+# How UTF-8 Splits Up Each Byte:
 
 Every byte in UTF-8 has 8 bits total, and each byte must wear a specific "label" at the front so a computer reading the stream never gets lost:
 
-#The Leading-Bit Rule:
+# The Leading-Bit Rule:
 
 When a UTF-8 decoder reads a starting byte, it looks at the very beginning of the 8-bit pattern:
 
@@ -19,10 +19,10 @@ First Byte Pattern	Number of Leading 1s	Total Bytes in Character
 
 (Note that a byte starting with 10xxxxxx has only one leading 1, which tells the reader "I am a continuation byte, not a starting byte.")
 
-#Methods to check a specific Unicode code point uses which byte pattern.
+# Methods to check a specific Unicode code point uses which byte pattern.
 
 
-##Method 1: Check the Code Point Range
+## Method 1: Check the Code Point Range
 
 UTF-8 assigns byte lengths based on strict hexadecimal boundaries:
 
@@ -33,7 +33,7 @@ U+0800 to U+FFFF		16 bits			3 bytes				1110xxxx 10xxxxxx 10xxxxxx
 U+10000 to U+10FFFF		21 bits			4 bytes				11110xxx 10xxxxxx 10xxxxxx 10xxxxxx
 
 
-##Method 2: Count the Significant Binary Bits
+## Method 2: Count the Significant Binary Bits
 
 Convert the hex value to binary and count how many bits it takes from its leftmost 1 to the end:
 • 7 bits or fewer → 1 byte
@@ -41,9 +41,10 @@ Convert the hex value to binary and count how many bits it takes from its leftmo
 • 12 to 16 bits → 3 bytes
 • 17 to 21 bits → 4 bytes
 
-***(Fun Info)***: As mentioned in the start there are 1,112,064 possible valid code points in total, but the highest value possible is 1,114,111. so the values range is 0 - 1,114,111 and the value "1,114,111" is 1,114,112th value. Even if there are 1,114,112 values in total but there are only 1,112,064 possible valid code points in total beacause Unicode permanently bans a block of 2,048 numbers in the middle (U+D800 to U+DFFF) from being used as valid UTF-8 characters.(1,114,112 - 1,112,064 = 2048). These 2048 values are surrogate positions strictly used for UTF-16 internal pairing.
+## ***(Fun Info)***: 
+As mentioned in the start there are 1,112,064 possible valid code points in total, but the highest value possible is 1,114,111. so the values range is 0 - 1,114,111 and the value "1,114,111" is 1,114,112th value. Even if there are 1,114,112 values in total but there are only 1,112,064 possible valid code points in total beacause Unicode permanently bans a block of 2,048 numbers in the middle (U+D800 to U+DFFF) from being used as valid UTF-8 characters.(1,114,112 - 1,112,064 = 2048). These 2048 values are surrogate positions strictly used for UTF-16 internal pairing.
 
-#Lets take an example '₹' character and see how it was encoded in UTF-8 format and stored in computers.
+# Lets take an example '₹' character and see how it was encoded in UTF-8 format and stored in computers.
 
 The decimal Unicode value of the Indian Rupee sign (₹) is 8377.
 Now convert decimal to hexadecimal value which is U+20B9.
@@ -53,7 +54,7 @@ Now convert hexadecimal value to raw binary sequence which is
 • B (11) = 1011
 • 9 = 1001
 i.e 0010 0000 1011 1001.
-##To find this character '₹' follows which byte pattern, I mentioned it by using two methods as shown above.
+## To find this character '₹' follows which byte pattern, I mentioned it by using two methods as shown above.
 Lets solve it using two methods shown as above:
 So as per Method 1, U+20B9 falls in 3rd category which is:
 U+0800 to U+FFFF; 16 bits; 3 bytes; 1110xxxx 10xxxxxx 10xxxxxx
