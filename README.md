@@ -47,12 +47,12 @@ Convert the hex value to binary and count how many bits it takes from its leftmo
 # Lets take an example '₹' character and see how it was encoded in UTF-8 format.
 
 The decimal Unicode value of the Indian Rupee sign (₹) is 8377.\
-Now convert decimal to hexadecimal value which is U+20B9.\
-Now convert hexadecimal value to raw binary sequence which is as follows:
+Now convert that decimal value to hexadecimal value which is U+20B9.\
+Now convert that hexadecimal value to raw binary sequence which is as follows:
 * 2 = 0010
 * 0 = 0000
 * B (11) = 1011
-* 9 = 1001
+* 9 = 1001\
 i.e 0010 0000 1011 1001.
 ## To find this character '₹' follows which byte pattern, I mentioned it by using two methods as shown above.
 Lets solve it using two methods shown as above:
