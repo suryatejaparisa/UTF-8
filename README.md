@@ -55,11 +55,12 @@ Now convert that hexadecimal value to raw binary sequence which is as follows:
 * 9 = 1001\
 \
 The raw binary sequence formed is 0010 0000 1011 1001.
-## To find this character '₹' follows which byte pattern, I mentioned it by using two methods as shown above.
-Lets solve it using two methods shown as above:
-So as per Method 1, U+20B9 falls in 3rd category which is:\
+\
+## I used two methods (shown above) to find the byte pattern of '₹' character.
+Lets solve it:\
+So as per the Method 1, U+20B9 falls in 3rd category which is:\
 U+0800 to U+FFFF; 16 bits; 3 bytes; 1110xxxx 10xxxxxx 10xxxxxx\
-And using Method 2, 0010 0000 1011 1001 binary sequence has 14 bits(counting from leftmost 1) and falls in category 3.\
+And by using Method 2, 0010 0000 1011 1001 binary sequence has 14 bits(counting from leftmost 1) and falls in category 3.\
 i.e • 12 to 16 bits → 3 bytes.
 
 Now filling the raw bits(10 0000 1011 1001) from LSB in 3 bytes format(1110xxxx 10xxxxxx 10xxxxxx):
@@ -67,4 +68,4 @@ Now filling the raw bits(10 0000 1011 1001) from LSB in 3 bytes format(1110xxxx 
 * Byte 2: 10 + 0000 10 = 10000010 (Hex: 0x82)
 * Byte 3: 10 + 11 1001 = 10111001 (Hex: 0xB9)
 
-So '₹' == E2 82 B9 (UTF-8)
+#So '₹' == E2 82 B9 (UTF-8)
