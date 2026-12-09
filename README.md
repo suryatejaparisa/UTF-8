@@ -53,6 +53,7 @@ Now convert that hexadecimal value to raw binary sequence which is as follows:
 * 0 = 0000
 * B (11) = 1011
 * 9 = 1001\
+\
 The raw binary sequence formed is 0010 0000 1011 1001.
 ## To find this character '₹' follows which byte pattern, I mentioned it by using two methods as shown above.
 Lets solve it using two methods shown as above:
