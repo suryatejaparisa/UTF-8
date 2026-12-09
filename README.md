@@ -68,4 +68,4 @@ Now filling the raw bits(10 0000 1011 1001) from LSB in 3 bytes format(1110xxxx 
 * Byte 2: 10 + 0000 10 = 10000010 (Hex: 0x82)
 * Byte 3: 10 + 11 1001 = 10111001 (Hex: 0xB9)
 
-#So '₹' == E2 82 B9 (UTF-8)
+# So '₹' == E2 82 B9 (UTF-8)
